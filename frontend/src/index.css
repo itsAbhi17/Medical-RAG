@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-surface: #0f1419;
+  --color-panel: #161d27;
+  --color-border: #2a3544;
+  --color-accent: #3d9eff;
+  --color-accent-dim: #2563a8;
+  --color-success: #34d399;
+  --color-warn: #fbbf24;
+  --color-muted: #8b9cb3;
+}
+
+body {
+  @apply m-0 min-h-screen bg-[var(--color-surface)] font-sans text-slate-100 antialiased;
+}
+
+#root {
+  @apply min-h-screen;
+}
